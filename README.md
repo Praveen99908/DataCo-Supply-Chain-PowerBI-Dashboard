@@ -177,31 +177,31 @@ rate remains an important operational concern.
 
 ## Executive Dashboard
 
-- <a href="https://github.com/Praveen99908/DataCo-Supply-Chain-PowerBI-Dashboard/blob/main/Customer%20Analysis%20Dashboard.png">Executive Data</a>
+- <a href="https://github.com/Praveen99908/DataCo-Supply-Chain-PowerBI-Dashboard/blob/main/Executive%20dashboard.png">Executive Data</a>
 
 ## Sales Analysis
 
-![Sales Analysis](Screenshots/Sales-Analysis.png)
+- <a href="https://github.com/Praveen99908/DataCo-Supply-Chain-PowerBI-Dashboard/blob/main/Sales%20Analysis%20Dashboard.png">Sales Data</a>
 
 ## Product Analysis
 
-![Product Analysis](Screenshots/Product-Analysis.png)
+- <a href="https://github.com/Praveen99908/DataCo-Supply-Chain-PowerBI-Dashboard/blob/main/Product%20Analysis.png">Product Data</a>
 
 ## Customer Analysis
 
-![Customer Analysis](Screenshots/Customer-Analysis.png)
+- <a href="https://github.com/Praveen99908/DataCo-Supply-Chain-PowerBI-Dashboard/blob/main/Customer%20Analysis%20Dashboard.png">Customer Data</a>
 
 ## Shipping Analysis
 
-![Shipping Analysis](Screenshots/Shipping-Analysis.png)
+- <a href="https://github.com/Praveen99908/DataCo-Supply-Chain-PowerBI-Dashboard/blob/main/Shipping%20Dashboard.png">Shipping Data</a>
 
 ## Profit Analysis
 
-![Profit Analysis](Screenshots/Profit-Analysis.png)
+- <a href="https://github.com/Praveen99908/DataCo-Supply-Chain-PowerBI-Dashboard/blob/main/Profit%20Dashboard.png">Profit Data</a>
 
 ## Executive Summary
 
-![Executive Summary](Screenshots/Executive-Summary.png)
+- <a href="https://github.com/Praveen99908/DataCo-Supply-Chain-PowerBI-Dashboard/blob/main/Executive%20Summary.png">Executive Summary Data</a>
 
 ---
 
