@@ -177,7 +177,7 @@ rate remains an important operational concern.
 
 ## Executive Dashboard
 
-![Executive Dashboard](Screenshots/Executive-Dashboard.png)
+![Executive Dashboard](C:\Users\Praveen\OneDrive\画像\Screenshots\data supply chain dashboards\Executive dashboard.png)
 
 ## Sales Analysis
 
