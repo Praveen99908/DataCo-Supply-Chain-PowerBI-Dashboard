@@ -177,7 +177,7 @@ rate remains an important operational concern.
 
 ## Executive Dashboard
 
-![Executive Dashboard](C:\Users\Praveen\OneDrive\画像\Screenshots\data supply chain dashboards\Executive dashboard.png)
+- <a href="https://github.com/Praveen99908/DataCo-Supply-Chain-PowerBI-Dashboard/blob/main/Customer%20Analysis%20Dashboard.png">Executive Data</a>
 
 ## Sales Analysis
 
